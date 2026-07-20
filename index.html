@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>NIRO BIT | Assistive Framework & Autonomous Assistance Robotics</title>
+  <meta name="description" content="Meet NIRO BIT—an AI-powered autonomous robotic assistant designed to help older adults and people with disabilities live more safely and independently. Built by NIRO Lab, North South University.">
+  <meta name="keywords" content="NIRO BIT, Assistive Framework, Assistive Robotics, AI Care, NIRO Lab, North South University, Autonomous Robot, Elderly Care, Assistive Technology">
+  <meta name="author" content="NIRO Lab">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Sticky Header -->
+  <header id="header">
+    <div class="container nav-container">
+      <a href="#hero" class="logo">
+        <span>NIRO BIT</span><span class="logo-dot"></span>
+      </a>
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#independence">Independence</a></li>
+          <li><a href="#demo">DEMO</a></li>
+          <li><a href="#who-its-for">Who It's For</a></li>
+          <li><a href="#intelligence">Intelligence</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div style="display: flex; align-items: center; gap: 1rem;">
+        <a href="#contact" class="btn btn-primary btn-glow">Connect with Lab</a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-tagline">
+          <span class="logo-dot"></span> Active Development: Vision 2036
+        </div>
+        <h1 class="hero-title">
+          Intelligent Assistance.<br>
+          <span class="text-gradient-cyber">Greater Independence.</span>
+        </h1>
+        <p class="hero-description">
+          Meet NIRO BIT—an AI-powered autonomous robotic assistant designed to help older adults and people with disabilities live more safely and independently.
+        </p>
+        <div class="hero-cta">
+          <a href="#demo" class="btn btn-primary btn-glow">Watch Demo</a>
+          <a href="#contact" class="btn btn-secondary">Request a Demo</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <div class="hero-media-wrapper">
+          <video class="hero-video" autoplay loop muted playsinline preload="auto">
+            <source src="Videos/introducing NIRO BIT/introducing NIRO BIT-1.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <div class="hero-media-overlay"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Meet NIRO BIT Section -->
+  <section class="section" id="about">
+    <div class="container" style="max-width: 850px; text-align: center; margin: 0 auto;">
+      <span class="section-tag">Introducing BIT</span>
+      <h2 class="section-title">Meet <span class="text-gradient-cyber">NIRO BIT</span></h2>
+      <p class="section-description" style="font-size: 1.15rem; line-height: 1.8;">
+        NIRO BIT is a state-of-the-art robotic assistant engineered to bring safety, companionship, and physical help directly into the homes of those who need it most. By combining advanced artificial intelligence with lightweight, cost-efficient hardware, it bridges the gap between complex robotics and daily accessibility.
+      </p>
+      <p class="section-description" style="margin-top: 1.5rem; font-size: 1.15rem; line-height: 1.8;">
+        Developed by NIRO Lab, BIT is designed from the ground up to solve the global care crisis—providing dignified, reliable support to enable aging in place and long-term independence.
+      </p>
+    </div>
+  </section>
+
+  <!-- Built for Everyday Independence Section -->
+  <section class="section" id="independence" style="background-color: var(--bg-secondary); border-top: 1px solid var(--glass-border);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Positive Empowerment</span>
+        <h2 class="section-title">Built for Everyday Independence</h2>
+        <p class="section-description">Rather than focusing on limitations, NIRO BIT empowers users by assisting with key daily tasks to maintain autonomy.</p>
+      </div>
+      <div class="independence-grid">
+        <!-- Card 1 -->
+        <div class="ind-card">
+          <div class="ind-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12V8H4v4M2 12h20M4 12v6h16v-6"/></svg>
+          </div>
+          <h3 class="ind-title">Carry Everyday Items</h3>
+          <p class="ind-desc">Safely transports groceries, books, plates, and personal belongings across household rooms.</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="ind-card">
+          <div class="ind-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </div>
+          <h3 class="ind-title">Pick Up Dropped Objects</h3>
+          <p class="ind-desc">Accurately identifies and retrieves items on the floor, saving physical strain.</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="ind-card">
+          <div class="ind-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <h3 class="ind-title">Navigate Indoors Safely</h3>
+          <p class="ind-desc">Utilizes advanced localization to maneuver smoothly through rooms and narrow doorways.</p>
+        </div>
+        <!-- Card 4 -->
+        <div class="ind-card">
+          <div class="ind-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/></svg>
+          </div>
+          <h3 class="ind-title">Respond to Falls</h3>
+          <p class="ind-desc">Constantly monitors posture safety zones to notify emergency contacts if a fall occurs.</p>
+        </div>
+        <!-- Card 5 -->
+        <div class="ind-card">
+          <div class="ind-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+          </div>
+          <h3 class="ind-title">Reach Difficult Places</h3>
+          <p class="ind-desc">Manipulates objects in hard-to-reach shelves or tables using its specialized physical arm.</p>
+        </div>
+        <!-- Card 6 -->
+        <div class="ind-card">
+          <div class="ind-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+          </div>
+          <h3 class="ind-title">Assist with Household Tasks</h3>
+          <p class="ind-desc">Provides lightweight domestic aid, helping users clean up and clean household areas.</p>
+        </div>
+        <!-- Card 7 -->
+        <div class="ind-card">
+          <div class="ind-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <h3 class="ind-title">Communicate Naturally</h3>
+          <p class="ind-desc">Responds to high-level speech requests, engaging in natural conversations.</p>
+        </div>
+        <!-- Card 8 -->
+        <div class="ind-card">
+          <div class="ind-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3 class="ind-title">Support Daily Routines</h3>
+          <p class="ind-desc">Maintains schedules and issues medicine reminders, ensuring routines run smoothly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive DEMO Section -->
+  <section class="section" id="demo">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Interactive Showcase</span>
+        <h2 class="section-title">See It in Action</h2>
+        <p class="section-description">Select a capability below to watch actual footage of NIRO BIT performing tasks in real-time environments.</p>
+      </div>
+      
+      <div class="showcase-layout">
+        <!-- Skill List Selector -->
+        <div class="showcase-list" id="showcase-list">
+          <button class="skill-btn active" data-video="Videos/WATCH DEMO/full demo.mp4" data-title="Full System Demo" data-desc="Complete overview of NIRO BIT's physical capabilities, human interaction features, and autonomous task performance.">
+            <span class="skill-btn-icon"></span>
+            <span class="skill-btn-text">Watch Full Demo</span>
+          </button>
+
+          <button class="skill-btn" data-video="Videos/problem statement/problem statement-1.mp4" data-title="Problem Statement & Necessity" data-desc="Understanding the global care crisis, staff shortages, and the critical need for open-source physical assistance frameworks.">
+            <span class="skill-btn-icon"></span>
+            <span class="skill-btn-text">Problem Statement</span>
+          </button>
+
+          <button class="skill-btn" data-video="Videos/greeting/greeting-1.mp4,Videos/greeting/greeting-2.mp4" data-title="Natural AI Interaction" data-desc="Engages in friendly voice interactions and responds politely, aiding psychological well-being.">
+            <span class="skill-btn-icon"></span>
+            <span class="skill-btn-text">Greeting & Companion</span>
+          </button>
+
+          <button class="skill-btn" data-video="Videos/companionship/companionship-1.mp4" data-title="Companionship & Patient Care" data-desc="Fosters daily emotional connection and responsive assistance for users in domestic settings.">
+            <span class="skill-btn-icon"></span>
+            <span class="skill-btn-text">Companionship</span>
+          </button>
+          
+          <button class="skill-btn" data-video="Videos/hold item/hold item-1.mp4" data-title="Autonomous Object Carrying" data-desc="NIRO BIT safely carries household elements, cups, and tools to assist users who experience limited mobility.">
+            <span class="skill-btn-icon"></span>
+            <span class="skill-btn-text">Autonomous Object Carrying</span>
+          </button>
+          
+          <button class="skill-btn" data-video="Videos/medicine pick place/medicine pick place-1.mp4,Videos/medicine pick place/medicine pick place-2.mp4,Videos/medicine pick place/medicine pick place-3.mp4,Videos/medicine pick place/medicine pick place-4.mp4" data-title="Object Picking & Placing" data-desc="Accurate object identification, trajectory planning, and grasping of critical items like medicine containers.">
+            <span class="skill-btn-icon"></span>
+            <span class="skill-btn-text">Medicine Pick & Place</span>
+          </button>
+
+          <button class="skill-btn" data-video="Videos/fall down detection/fall down detection-1.mp4" data-title="Fall Detection & Emergency Alerts" data-desc="Real-time optical monitoring of elderly movements to identify falls instantly and trigger automatic emergency contact loops.">
+            <span class="skill-btn-icon"></span>
+            <span class="skill-btn-text">Fall Detection & Alerts</span>
+          </button>
+
+          <button class="skill-btn" data-video="Videos/gesture controll/gesture controll-1.mp4" data-title="Gesture Control & Imitation" data-desc="Tracks human arm gestures and imitates movements or executes specific tasks via non-verbal command interfaces.">
+            <span class="skill-btn-icon"></span>
+            <span class="skill-btn-text">Gesture Control</span>
+          </button>
+
+          <button class="skill-btn" data-video="Videos/gurbage handling/gurbage handling-1.mp4" data-title="Smart Garbage Handling" data-desc="Classifies and handles domestic waste dynamically, ensuring clean and sanitarily maintained surroundings.">
+            <span class="skill-btn-icon"></span>
+            <span class="skill-btn-text">Garbage Handling</span>
+          </button>
+
+          <button class="skill-btn" data-video="Videos/follow/follow-1.mp4" data-title="Human Follow & Navigation" data-desc="Engages face and body tracking to safely navigate alongside a companion inside dynamic rooms.">
+            <span class="skill-btn-icon"></span>
+            <span class="skill-btn-text">Human Following</span>
+          </button>
+
+          <button class="skill-btn" data-video="Videos/control from outside/control from outside-1.mp4,Videos/control from outside/control from outside-2.mp4" data-title="Remote Operator Interface" data-desc="Supports secure web socket links allowing caregivers or doctors to guide the robot from external networks.">
+            <span class="skill-btn-icon"></span>
+            <span class="skill-btn-text">Outside Control</span>
+          </button>
+        </div>
+        
+        <!-- Video Player Theater -->
+        <div class="theater-container">
+          <div class="theater-video-wrapper">
+            <video id="showcase-video" class="theater-video" controls autoplay muted playsinline preload="auto">
+              <source src="Videos/WATCH DEMO/full demo.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+          <div class="theater-info">
+            <h3 class="theater-title" id="theater-title">Full System Demo</h3>
+            <p class="theater-desc" id="theater-desc">Complete overview of NIRO BIT's physical capabilities, human interaction features, and autonomous task performance.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- See It In Action Quick Grid Section -->
+  <section class="section" style="border-top: 1px solid var(--glass-border); background-color: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Quick Previews</span>
+        <h2 class="section-title">Visual Capability Grid</h2>
+        <p class="section-description">Hover over any capability card below to watch a quick live looping demonstration of the feature.</p>
+      </div>
+      <div class="action-grid">
+        <!-- Card 1 -->
+        <div class="action-card">
+          <div class="action-media">
+            <video class="hover-play-video" loop muted playsinline preload="auto">
+              <source src="Videos/medicine pick place/medicine pick place-1.mp4" type="video/mp4">
+            </video>
+            <div class="hover-play-indicator">Hover to Play</div>
+          </div>
+          <div class="action-info">
+            <h4>Delivering Medication</h4>
+            <p>Navigating and handing prescription packages to patients.</p>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="action-card">
+          <div class="action-media">
+            <video class="hover-play-video" loop muted playsinline preload="auto">
+              <source src="Videos/hold item/hold item-1.mp4" type="video/mp4">
+            </video>
+            <div class="hover-play-indicator">Hover to Play</div>
+          </div>
+          <div class="action-info">
+            <h4>Carrying Groceries</h4>
+            <p>Transporting loaded items safely across rooms.</p>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="action-card">
+          <div class="action-media">
+            <video class="hover-play-video" loop muted playsinline preload="auto">
+              <source src="Videos/medicine pick place/medicine pick place-3.mp4" type="video/mp4">
+            </video>
+            <div class="hover-play-indicator">Hover to Play</div>
+          </div>
+          <div class="action-info">
+            <h4>Picking up a Bottle</h4>
+            <p>Grasping and lifting dynamic plastic cups and containers.</p>
+          </div>
+        </div>
+        <!-- Card 4 -->
+        <div class="action-card">
+          <div class="action-media">
+            <video class="hover-play-video" loop muted playsinline preload="auto">
+              <source src="Videos/fall down detection/fall down detection-1.mp4" type="video/mp4">
+            </video>
+            <div class="hover-play-indicator">Hover to Play</div>
+          </div>
+          <div class="action-info">
+            <h4>Responding to a Fall</h4>
+            <p>Detecting sudden anomalies in user postures.</p>
+          </div>
+        </div>
+        <!-- Card 5 -->
+        <div class="action-card">
+          <div class="action-media">
+            <video class="hover-play-video" loop muted playsinline preload="auto">
+              <source src="Videos/follow/follow-1.mp4" type="video/mp4">
+            </video>
+            <div class="hover-play-indicator">Hover to Play</div>
+          </div>
+          <div class="action-info">
+            <h4>Following a User</h4>
+            <p>Active LiDAR tracking and companion movement pacing.</p>
+          </div>
+        </div>
+        <!-- Card 6 -->
+        <div class="action-card">
+          <div class="action-media">
+            <video class="hover-play-video" loop muted playsinline preload="auto">
+              <source src="Videos/greeting/greeting-1.mp4" type="video/mp4">
+            </video>
+            <div class="hover-play-indicator">Hover to Play</div>
+          </div>
+          <div class="action-info">
+            <h4>Answering Voice Commands</h4>
+            <p>Responding with natural speech synthesis to requests.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Who It's For Section -->
+  <section class="section" id="who-its-for" style="border-top: 1px solid var(--glass-border);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Designed for Everyone</span>
+        <h2 class="section-title">Who It's For</h2>
+        <p class="section-description">Providing safety and assistance tailored to individuals, families, and healthcare organizations.</p>
+      </div>
+      <div class="who-grid">
+        <div class="who-card">
+          <h3>Older Adults</h3>
+          <p>Age in place safely with autonomous help for daily tasks, reminders, and fall monitoring.</p>
+        </div>
+        <div class="who-card">
+          <h3>People with Disabilities</h3>
+          <p>Overcome physical barriers with custom carrying aid and remote manipulation help.</p>
+        </div>
+        <div class="who-card">
+          <h3>Families & Caregivers</h3>
+          <p>Get peace of mind through secure notifications and optional remote checking protocols.</p>
+        </div>
+        <div class="who-card">
+          <h3>Hospitals & Rehab</h3>
+          <p>Optimize patient support and relieve staff burnout with autonomous check-ins.</p>
+        </div>
+        <div class="who-card">
+          <h3>Assisted Living</h3>
+          <p>Deliver scalable care protocols and maintain high levels of daily security.</p>
+        </div>
+        <div class="who-card">
+          <h3>Research Institutions</h3>
+          <p>Deploy research algorithms easily using our fully accessible open ROS 2 API structure.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- The Intelligence Behind BIT Section -->
+  <section class="section" id="intelligence" style="background-color: var(--bg-secondary); border-top: 1px solid var(--glass-border);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Cognitive Architecture</span>
+        <h2 class="section-title">The Intelligence Behind BIT</h2>
+        <p class="section-description">A real-time physical AI stack orchestrating perception, planning, and interaction.</p>
+      </div>
+      
+      <!-- Visual Pipeline Diagram -->
+      <div class="pipeline-wrapper">
+        <div class="pipeline-container">
+          <div class="pipeline-step">
+            <div class="pipeline-number">1</div>
+            <div class="pipeline-step-title">Perception</div>
+          </div>
+          <div class="pipeline-arrow">→</div>
+          <div class="pipeline-step">
+            <div class="pipeline-number">2</div>
+            <div class="pipeline-step-title">Understanding</div>
+          </div>
+          <div class="pipeline-arrow">→</div>
+          <div class="pipeline-step">
+            <div class="pipeline-number">3</div>
+            <div class="pipeline-step-title">Planning</div>
+          </div>
+          <div class="pipeline-arrow">→</div>
+          <div class="pipeline-step">
+            <div class="pipeline-number">4</div>
+            <div class="pipeline-step-title">Navigation</div>
+          </div>
+          <div class="pipeline-arrow">→</div>
+          <div class="pipeline-step">
+            <div class="pipeline-number">5</div>
+            <div class="pipeline-step-title">Manipulation</div>
+          </div>
+          <div class="pipeline-arrow">→</div>
+          <div class="pipeline-step">
+            <div class="pipeline-number">6</div>
+            <div class="pipeline-step-title">Interaction</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tech-grid">
+        <div class="tech-card">
+          <h4>Computer Vision</h4>
+          <p>YOLO object models, posture evaluation, and face depth mapping.</p>
+        </div>
+        <div class="tech-card">
+          <h4>Large Language Models</h4>
+          <p>Local AI reasoning loops to understand high-level instructions.</p>
+        </div>
+        <div class="tech-card">
+          <h4>ROS 2 Orchestration</h4>
+          <p>Enterprise-grade robot middleware managing asynchronous subsystems.</p>
+        </div>
+        <div class="tech-card">
+          <h4>SLAM Navigation</h4>
+          <p>Adaptive mapping and pathway creation using LiDAR and depth feeds.</p>
+        </div>
+        <div class="tech-card">
+          <h4>Voice AI Interface</h4>
+          <p>Accurate speech recognition filtering surrounding noise factors.</p>
+        </div>
+        <div class="tech-card">
+          <h4>Robotic Manipulation</h4>
+          <p>Inverse kinematics calculation driving smooth multi-joint arm moves.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Safety & Reliability Section -->
+  <section class="section" id="safety" style="border-top: 1px solid var(--glass-border);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Fail-Safe Standards</span>
+        <h2 class="section-title">Safety & Reliability</h2>
+        <p class="section-description">Engineered to work collaboratively alongside humans with multiple redundant backup protections.</p>
+      </div>
+      <div class="safety-grid">
+        <div class="safety-card">
+          <div class="safety-icon">🛡️</div>
+          <h4>Obstacle Avoidance</h4>
+          <p>Continuous room path scanning to steer clear of humans and furniture.</p>
+        </div>
+        <div class="safety-card">
+          <div class="safety-icon">👥</div>
+          <h4>Human Detection</h4>
+          <p>Maintains dynamic bubble parameters, slowing down when near people.</p>
+        </div>
+        <div class="safety-card">
+          <div class="safety-icon">🛑</div>
+          <h4>Emergency Stop</h4>
+          <p>Instant mechanical and software overrides that stop movement immediately.</p>
+        </div>
+        <div class="safety-card">
+          <div class="safety-icon">🗺️</div>
+          <h4>Safe Navigation</h4>
+          <p>Maintains local boundary limits to prevent entering steep stairs or drops.</p>
+        </div>
+        <div class="safety-card">
+          <div class="safety-icon">⚡</div>
+          <h4>Continuous Diagnostics</h4>
+          <p>Real-time self-checking loops reporting battery and motor stability.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hardware Specifications Section -->
+  <section class="section" id="hardware-specs" style="border-top: 1px solid var(--glass-border);">
+    <div class="container specs-grid">
+      <div class="specs-media">
+        <div class="hardware-card">
+          <img src="bit-hardware.jpg" alt="NIRO BIT Hardware Specifications" class="hardware-img">
+          <div class="hardware-glow"></div>
+        </div>
+      </div>
+      <div class="specs-content">
+        <span class="section-tag">Physical Architecture</span>
+        <h2 class="section-title">Hardware Specifications</h2>
+        <p class="section-description">
+          Engineered for everyday accessibility, BIT’s mechanical and electrical architecture balances robust performance with user-safe collaborative operations.
+        </p>
+        <div class="stats-mini-grid">
+          <div class="stat-mini">
+            <span class="stat-num">Jetson Orin NX</span>
+            <span class="stat-lbl">High-performance AI compute board executing local LLM and perception networks.</span>
+          </div>
+          <div class="stat-mini">
+            <span class="stat-num">STM32 M4 MCU</span>
+            <span class="stat-lbl">Low-level real-time motor control and wheel encoder feedback loops.</span>
+          </div>
+          <div class="stat-mini">
+            <span class="stat-num">LiDAR & RGB-D</span>
+            <span class="stat-lbl">360° laser scans combined with depth vision sensor feeds.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Software Specifications Section -->
+  <section class="section" id="software-specs" style="background-color: var(--bg-secondary); border-top: 1px solid var(--glass-border);">
+    <div class="container specs-grid">
+      <div class="specs-content">
+        <span class="section-tag">Physical AI Stack</span>
+        <h2 class="section-title">Software Architecture</h2>
+        <p class="section-description">
+          The brain of BIT runs on a multi-threaded ROS 2 orchestrator, integrating local intelligence models with low-latency hardware controls.
+        </p>
+        <div class="stats-mini-grid">
+          <div class="stat-mini">
+            <span class="stat-num">Local LLM Node</span>
+            <span class="stat-lbl">Real-time reasoning and task planning running directly on Jetson hardware.</span>
+          </div>
+          <div class="stat-mini">
+            <span class="stat-num">ASR Offline SDK</span>
+            <span class="stat-lbl">Local speech-to-text decoding using the XF-MIC circular array.</span>
+          </div>
+          <div class="stat-mini">
+            <span class="stat-num">Nav2 & SLAM</span>
+            <span class="stat-lbl">Adaptive LiDAR mapping and obstacle-avoidance path planning.</span>
+          </div>
+        </div>
+      </div>
+      <div class="specs-media">
+        <!-- Software Architecture Card -->
+        <div class="software-card">
+          <div class="software-header">
+            <div class="software-dot"></div> ROS 2 Humble Workspace
+          </div>
+          <ul class="software-list">
+            <li>
+              <span class="sw-pkg">large_models</span>
+              <span class="sw-desc">Local LLM reasoning & vision-language models</span>
+            </li>
+            <li>
+              <span class="sw-pkg">navigation & slam</span>
+              <span class="sw-desc">Nav2 stack & LiDAR-based mapping nodes</span>
+            </li>
+            <li>
+              <span class="sw-pkg">xf_mic_asr_offline</span>
+              <span class="sw-desc">Speech recognition and noise filtration drivers</span>
+            </li>
+            <li>
+              <span class="sw-pkg">bringup & driver</span>
+              <span class="sw-desc">STM32 controller bridge & system launch scripts</span>
+            </li>
+          </ul>
+          <div class="software-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Performance Analytics Section -->
+  <section class="section" id="hardware" style="background-color: var(--bg-secondary); border-top: 1px solid var(--glass-border);">
+    <div class="container" style="display: flex; flex-direction: column; align-items: center; gap: 2.5rem; margin: 0 auto; max-width: 1100px;">
+      <div class="section-header" style="text-align: center;">
+        <span class="section-tag">Benchmarked Efficiency</span>
+        <h2 class="section-title">Performance Analytics</h2>
+      </div>
+      <div class="performance-card" style="max-width: 1000px; width: 100%; padding: 1.5rem;">
+        <img src="Performance analysis.png" alt="NIRO BIT Performance Charts" class="performance-img">
+        <div class="performance-glow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Impact (Stats) Section -->
+  <section class="metrics" id="impact" style="border-top: 1px solid var(--glass-border); border-bottom: 1px solid var(--glass-border);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Global Vision</span>
+        <h2 class="section-title">OUR VISION</h2>
+        <p class="section-description">We are driving the physical AI transition to secure care for everyone, everywhere.</p>
+      </div>
+      <div class="metrics-grid" style="margin-top: 3rem;">
+        <div class="metric-card">
+          <div class="metric-number" data-target="500">0</div>
+          <div class="metric-title">People Served Globally</div>
+          <p class="metric-description">Targeting 500M+ lives transformed across 60+ countries.</p>
+        </div>
+        <div class="metric-card">
+          <div class="metric-number" data-target="1">0</div>
+          <div class="metric-title">Autonomous Care / Day</div>
+          <p class="metric-description">Aiming for 1B+ helpful daily physical assistance interactions.</p>
+        </div>
+        <div class="metric-card">
+          <div class="metric-number" data-target="6">0</div>
+          <div class="metric-title">Ecosystem Market Value</div>
+          <p class="metric-description">An open market cap valuation scaling up to USD 6B.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <section class="section" id="team">
+    <div class="container team-grid">
+      <div class="team-content">
+        <span class="section-tag">NIRO Lab</span>
+        <h2 class="section-title">The Engineering Team</h2>
+        <p class="section-description">
+          NIRO BIT is developed by researchers at **NIRO Lab, North South University**, collaborating globally to advance the state of the art in medical foundation models and open physical AI infrastructure.
+        </p>
+        <p class="section-description" style="margin-top: 1rem;">
+          Our lab is dedicated to solving complex health challenges by designing robots that are safe, effective, and accessible to everyone.
+        </p>
+      </div>
+      <div class="team-media">
+        <div class="team-video-wrapper">
+          <video class="team-video" autoplay loop muted playsinline preload="auto">
+            <source src="Videos/Team/Team-1.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <div class="team-video-overlay"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partners & Recognition Section -->
+  <section class="section" id="partners" style="background-color: var(--bg-secondary); border-top: 1px solid var(--glass-border); text-align: center;">
+    <div class="container">
+      <span class="section-tag">Recognition</span>
+      <h2 class="section-title">Partners & Collaboration</h2>
+      <p class="section-description" style="margin-bottom: 3rem;">Working alongside leading engineering bodies and regional organizations.</p>
+      
+      <div class="partners-grid">
+        <div class="partner-logo-card">NIRO Lab</div>
+        <div class="partner-logo-card">North South University</div>
+        <div class="partner-logo-card">BEAR Summit</div>
+        <div class="partner-logo-card">BSIA</div>
+        <div class="partner-logo-card">Silicon River</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Request a Demo (Contact) Section -->
+  <section class="section" id="contact" style="border-top: 1px solid var(--glass-border);">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <h2 class="contact-title">Experience the Future<br><span class="text-gradient-cyber">Request a Demo</span></h2>
+        <p class="section-description" style="max-width: 480px; margin-bottom: 2rem;">
+          Interested in academic pilots, hardware integrations, or licensing? Get in touch with our coordinators directly.
+        </p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div>
+              <div class="contact-item-title">Location</div>
+              <div class="contact-item-desc">NIRO Lab, North South University, Bashundhara, Dhaka, Bangladesh</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-email-card">
+        <h3 class="email-card-title">Mail Us Directly</h3>
+        <p class="email-card-subtitle">For research partnerships, academic licensing, or scheduled demos, please email our coordinators.</p>
+        <div class="email-links-container">
+          <a href="mailto:shahnewaz.siddique@northsouth.edu" class="large-email-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="email-icon">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            shahnewaz.siddique@northsouth.edu
+          </a>
+          <a href="mailto:yasin.arafat03@northsouth.edu" class="large-email-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="email-icon">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            yasin.arafat03@northsouth.edu
+          </a>
+          <a href="mailto:farhana.tusti@northsouth.edu" class="large-email-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="email-icon">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            farhana.tusti@northsouth.edu
+          </a>
+          <a href="mailto:nirolaboratory@gmail.com" class="large-email-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="email-icon">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            nirolaboratory@gmail.com
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span>NIRO BIT</span>
+          <p>Democratizing physical AI care and assistive robotics globally.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4 class="footer-links-title">Ecosystem</h4>
+          <ul class="footer-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#demo">DEMO</a></li>
+            <li><a href="#hardware">Specs</a></li>
+            <li><a href="#team">Team</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4 class="footer-links-title">Research</h4>
+          <ul class="footer-links">
+            <li><a href="https://www.northsouth.edu/" target="_blank">North South University</a></li>
+            <li><a href="#team">NIRO Lab</a></li>
+            <li><a href="https://www.ieee.org" target="_blank">IEEE Robotics Standards</a></li>
+            <li><a href="https://www.undp.org" target="_blank">UNDP Goals</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 NIRO Lab. All Rights Reserved.</div>
+        <div>Designed for Equity and Global Healthcare Accessibility.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS Logic -->
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+People with aging and disabilities face daily challenges: Carrying objects Object picking & placing Mobility & navigation Fall emergencies Reaching inaccessible items Household waste and cleanliness Communication & interaction Remembering daily tasks and medication
+
+To solve these challenges, NIRO BIT provides AI-powered, autonomous physical assistance through robotics, including:
+
+
+
+Autonomous object carrying
+
+Object detection, picking & placing
+
+Voice-controlled autonomous navigation
+
+Real-time fall detection & emergency alerts
+
+Face recognition & human following
+
+Real-time arm pose imitation
+
+Indoor mapping & localization
+
+AI-powered voice conversation
+
+Visual scene understanding (describe, summarize & answer questions)
+
+Smart waste classification & disposal
+
+
+
